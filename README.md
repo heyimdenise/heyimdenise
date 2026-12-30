@@ -39,5 +39,7 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=heyimdenise&theme=rose&mode=weekly" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=heyimdenise&show_icons=true&theme=rose&hide_border=true&hide_rank=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=heyimdenise&layout=compact&theme=rose&hide_border=true" />
 </p>
+

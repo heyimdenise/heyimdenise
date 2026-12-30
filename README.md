@@ -4,8 +4,11 @@
 <img align="right" width="250" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExNDY1OG1oMWszOG91ZzAwMXhjZmxmb2ZkbTFnM2xoYWQ3ZWFvNzhxMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/13HBDT4QSTpveU/giphy.gif">
   
 **🎓 Studying Computer Science @ SDSU**
+
 **💭 Interested in AI/ML, SWE & Automation**
+
 **🤖 Machine Learning ISA (Former Robotics ISA)**
+
 **🌱 Currently exploring applied AI and intelligent systems**
 </p>
 
@@ -14,11 +17,23 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,cpp,c,java,javascript,html,pytorch,tensorflow,sklearn,mysql" />
+  <b>Programming Languages</b><br><br>
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,javascript,r,html" />
 </p>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=r,vscode,cmake,git,linux,arduino" />
+  <b>AI / Machine Learning</b><br><br>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" />
+</p>
+
+<p align="center">
+  <b>Frameworks & Databases</b><br><br>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,mysql,supabase" />
+</p>
+
+<p align="center">
+  <b>Developer Tools</b><br><br>
+  <img src="https://skillicons.dev/icons?i=vscode,cmake,git,github,linux,arduino" />
 </p>
 
 ## 📊 GitHub Stats

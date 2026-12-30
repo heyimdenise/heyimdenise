@@ -36,6 +36,7 @@
   <img src="https://skillicons.dev/icons?i=vscode,cmake,git,github,linux,arduino" />
 </p>
 
+
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -43,4 +44,7 @@
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=heyimdenise&layout=compact&theme=rose&hide_border=true" />
 </p>
 
+<p align="center">
+  <img width="75%" src="https://streak-stats.demolab.com?user=heyimdenise&theme=rose&mode=weekly&hide_border=true" />
+</p>
 

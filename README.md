@@ -7,7 +7,7 @@
 
 **💭 Interested in AI/ML, SWE & Automation**
 
-**🤖 Machine Learning ISA (Former Robotics ISA)**
+**🤖 Machine Learning & Statistics ISA (Former Robotics ISA)**
 
 **🌱 Currently exploring applied AI and intelligent systems**
 </p>
